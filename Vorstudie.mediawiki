@@ -1,0 +1,19 @@
+== Zielstellung ==
+Eine App zur virtuellen Schalgzeugspiel mittels Schwerkraft-Sensor eines Android-Smartphones entwickeln und untersuchen
+
+== Stand der Technik ==
+* Smartphones und Tablets
+** Android
+*** Play Store
+**** Virtual Drum-Apps, die auf dem Drücken auf das Touchscreen basieren
+**** Keine Accelerometer basierte Apps für virtuellen Schlagzeugspiel wurden im Play Store gefunden
+** iOS
+*** App Store
+**** ähnliche Apps wie in Google Play Store
+* Andere virtuelle Schlagzeuge
+** Kinect, Playstation Move, Nintendo Wii
+*** verschiedene Anwendungen z. B. [https://github.com/luaneyed/bolbbalgan-drum [link]] (Documentation: [https://docs.google.com/document/d/1xUiJRVSoeD-NyW3MmriPvrCooNWrUK7gb-mOx0cIjmo/edit [link]])
+
+== Entwicklung für Android ==
+* IDE: Android Studio
+* Programmiersprache: Kotlin, Java, XML
