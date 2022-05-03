@@ -2,6 +2,11 @@
 * MainActivity
 * SettingActivity
 
+TODO?: Klassendiagramm
+
+== GUI-Entwurf ==
+TODO
+
 == Werkzeuge ==
 * IDE: Android Studio
 * Programmiersprache: Kotlin, Java, XML
