@@ -7,3 +7,6 @@ Welcome to the VirtRealTUD wiki!
 * [[Evaluation]]
 * [[Erweiterung]]
 * [[Doku+Video]]
+
+[Digitales Schlaggerät - Projektvorschlag.pdf](https://github.com/tomlud123/VirtRealTUD/files/8612507/Digitales.Schlaggerat.-.Projektvorschlag.von.Tomasz.Ludyga.pdf)
+
