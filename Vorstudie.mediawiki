@@ -13,7 +13,3 @@ Eine App zur virtuellen Schalgzeugspiel mittels Schwerkraft-Sensor eines Android
 * Andere virtuelle Schlagzeuge
 ** Kinect, Playstation Move, Nintendo Wii
 *** verschiedene Anwendungen z. B. [https://github.com/luaneyed/bolbbalgan-drum [link]] (Documentation: [https://docs.google.com/document/d/1xUiJRVSoeD-NyW3MmriPvrCooNWrUK7gb-mOx0cIjmo/edit [link]])
-
-== Entwicklung für Android ==
-* IDE: Android Studio
-* Programmiersprache: Kotlin, Java, XML
