@@ -1,3 +1,7 @@
 == Software-Schnittstellen ==
 * MainActivity
 * SettingActivity
+
+== Werkzeuge ==
+* IDE: Android Studio
+* Programmiersprache: Kotlin, Java, XML
