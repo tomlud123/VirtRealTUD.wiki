@@ -4,6 +4,9 @@
 
 TODO?: Klassendiagramm
 
+== Logik ==
+* TODO
+
 == GUI-Entwurf ==
 TODO
 
