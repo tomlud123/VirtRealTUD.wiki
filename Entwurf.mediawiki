@@ -5,9 +5,11 @@
 TODO?: Klassendiagramm
 
 == Logik ==
-
 === Schlagerkennung ===
 * Buffer mit N gravity scans
+* Scan result = Projektion des Beschleunigungvektors auf die Randkante des Smartphones
+![image](https://user-images.githubusercontent.com/44008418/167493724-44a3d770-d4ab-4662-9638-f5bfa8fa7a99.png)
+
 * Result collect mode
 ** Average mode - takes average of scan results from buffer
 * Threshold X for result
