@@ -16,6 +16,7 @@ TODO?: Klassendiagramm
 
 == GUI-Entwurf ==
 TODO
+* https://material.io/design/guidelines-overview
 
 == Werkzeuge ==
 * IDE: Android Studio
