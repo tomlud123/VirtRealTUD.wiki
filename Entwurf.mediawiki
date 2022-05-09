@@ -7,7 +7,7 @@ TODO?: Klassendiagramm
 == Logik ==
 * Buffer mit N gravity scans
 * Result collect mode
-** Sum mode - sums scans results
+** Sum mode - sums scans results from buffer
 * Threshold X for scans result
 ** if reached - play sound
 *** don't play if sound already playing or threshold wasn't below since last sound play
