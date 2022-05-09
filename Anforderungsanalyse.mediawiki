@@ -1,7 +1,7 @@
 == Funktionale Anforderungen ==
 * Abspielen eines Schlagzeugklanges bei simulierten Schlagbewegung
 * Einstellbarkeit von Sensibilität
-* Klangverwaltung je nach Bewegungsart und Einstellungen
+* Klangverwaltung je nach Bewegungsart und Einstellungen (Sample auswählen oder hochladen)
 * Akzeptanz gängiger Formaten von Samples (midi, wav, ...)
 
 == Qualitative Anforderungen ==
