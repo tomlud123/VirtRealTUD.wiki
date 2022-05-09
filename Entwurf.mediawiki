@@ -5,6 +5,8 @@
 TODO?: Klassendiagramm
 
 == Logik ==
+
+=== Schlagerkennung ===
 * Buffer mit N gravity scans
 * Result collect mode
 ** Average mode - takes average of scan results from buffer
