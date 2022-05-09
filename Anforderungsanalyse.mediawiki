@@ -2,11 +2,11 @@
 * Abspielen eines Schlagzeugklanges bei simulierten Schlagbewegung
 * Einstellbarkeit von Sensibilität
 * Klangverwaltung je nach Bewegungsart und Einstellungen
+* Akzeptanz gängiger Formaten von Samples (midi, wav, ...)
 
 == Qualitative Anforderungen ==
 * 99% korrekte Erkennung eines Schlages (bei optimalen Einstellung)
 * Verzögerung von maximal 50 ms
 * Intuitive, verständliche Einstellungen
 * Nutzbarkeit mit sowohl rechten als auch linken Hand
-* Akzeptanz gängiger Formaten von Samples (midi, wav, ...)
 * Softwarequalität nach ISO 25010
