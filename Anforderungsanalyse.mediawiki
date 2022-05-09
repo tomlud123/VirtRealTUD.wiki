@@ -1,12 +1,12 @@
 == Funktionale Anforderungen ==
 * Abspielen eines Schlagzeugklanges bei simulierten Schlagbewegung
 * Einstellbarkeit von Sensibilität
-* Nutzbarkeit mit sowohl rechten als auch linken Hand
 * Klangverwaltung je nach Bewegungsart und Einstellungen
 
 == Qualitative Anforderungen ==
 * 99% korrekte Erkennung eines Schlages (bei optimalen Einstellung)
 * Verzögerung von maximal 50 ms
 * Intuitive, verständliche Einstellungen
+* Nutzbarkeit mit sowohl rechten als auch linken Hand
 * Akzeptanz gängiger Formaten von Samples (midi, wav, ...)
 * Softwarequalität nach ISO 25010
