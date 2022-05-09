@@ -4,4 +4,8 @@
 * Klangverwaltung je nach Bewegungsart und Einstellungen
 
 == Qualitative Anforderungen ==
-* TODO
+* 99% korrekte Erkennung eines Schlages (bei optimalen Einstellung)
+* Verzögerung von maximal 50 ms
+* Intuitive, verständliche Einstellungen
+* Akzeptanz gängiger Formaten von Samples (midi, wav, ...)
+* Softwarequalität nach ISO 25010
