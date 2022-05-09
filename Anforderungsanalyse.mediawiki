@@ -1,7 +1,7 @@
 == Funktionale Anforderungen ==
 * Abspielen eines Schlagzeugklanges bei simulierten Schlagbewegung
 * Einstellbarkeit von Sensibilität
-* Klangverwaltung
+* Klangverwaltung je nach Bewegungsart und Einstellungen
 
 == Qualitative Anforderungen ==
 * TODO
