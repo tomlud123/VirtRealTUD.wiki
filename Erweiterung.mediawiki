@@ -1,0 +1,3 @@
+== TODOs ==
+* Eigene Samples hochladen
+* Aktuelle Einstellungen in MainActivity zeigen
